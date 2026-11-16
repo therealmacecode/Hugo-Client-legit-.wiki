@@ -1,0 +1,1 @@
+This plugin is only for hugosmp/pvp.net the client dtects in what server you on other server most of the features get banned.
